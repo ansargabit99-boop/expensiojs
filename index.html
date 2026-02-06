@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Expense Tracker</h1>
+
+  <section class="card">
+    <h2>Income</h2>
+
+    <label>Description</label>
+    <input type="text" class="income" placeholder="e.g. Salary">
+
+    <label>Amount (₦)</label>
+    <input type="number" class="inAmount" placeholder="e.g. 100000" required>
+
+    <button type="submit" class="add-in" >Add Income</button>
+  </section>
+
+  <section class="card">
+    <h2>Expenses</h2>
+
+    <label>Description</label>
+    <input class="desc" type="text" placeholder="e.g. Rent">
+
+    <label>Category</label>
+    <select>
+      <option>Housing</option>
+      <option>Food</option>
+      <option>Transport</option>
+      <option>Entertainment</option>
+    </select>
+
+    <label>Amount (₦)</label>
+    <input class="price" type="number" placeholder="e.g. 50000">
+
+    <button class="add-ex">Add Expense</button>
+  </section>
+
+  <section class="card">
+    <h2>Transaction History</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Description</th>
+          <th>Category</th>
+          <th>Amount (₦)</th>
+        </tr>
+      </thead>
+      <tbody class="list" >
+       
+      </tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>Budget Summary</h2>
+
+    <p>Total Income: $<span class="tin"></span></p>
+    <p>Total Expenses: $<span class="tex"></span></p>
+    <p><strong>Balance: $<span class="Balance"></span></strong></p>
+
+    <button class="clear">Clear All</button>
+  </section>
+<script src="index.js"></script>
+</body>
+</html>
